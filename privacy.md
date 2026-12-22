@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Fore! Privacy Policy
 
-_Last updated: 3 November 2026_
+_Last updated: 22 December 2026_
 
 Fore! is a golf game for iPhone. We don't collect, store or sell your personal information, and the game has no
 accounts and no tracking. The free courses show ads, which come from Google (see "Ads" below).
@@ -66,8 +66,8 @@ Courses are bought through the App Store. Apple handles the payment; we never se
 
 ## Children
 
-Fore! is suitable for all ages. We collect no personal information from anyone, including children; the ads are
-limited to ones rated PG or lower and are never personalised.
+Fore! is rated 13+ on the App Store (12+ in some places). We collect no personal information from anyone,
+including children; the ads are limited to ones rated PG or lower and are never personalised.
 
 ## Changes
 
