@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Fore! Privacy Policy
 
-_Last updated: 19 October 2026_
+_Last updated: 3 November 2026_
 
 Fore! is a golf game for iPhone. We don't collect, store or sell your personal information, and the game has no
 accounts and no tracking. The free courses show ads, which come from Google (see "Ads" below).
@@ -15,8 +15,8 @@ accounts and no tracking. The free courses show ads, which come from Google (see
 
 - **Your golfers and progress.** Player names, how your golfers look, your stars, achievements, unlocked gear, driving
   range records and Daily Challenge results are saved on your iPhone.
-- **Motion.** When you swing, Fore! reads your iPhone's motion sensors to work out the swing. This is processed on your
-  iPhone as you play and is never stored or sent anywhere.
+- **Motion.** When you play with Gentle (a flick of the wrists), Fore! reads your iPhone's motion sensors to work out
+  each shot. This is processed on your iPhone as you play and is never stored or sent anywhere.
 
 ## iCloud
 
