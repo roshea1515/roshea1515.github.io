@@ -6,10 +6,10 @@ permalink: /privacy/
 
 # Fore! Privacy Policy
 
-_Last updated: 22 December 2026_
+_Last updated: 23 December 2026_
 
 Fore! is a golf game for iPhone. We don't collect, store or sell your personal information, and the game has no
-accounts and no tracking. The free courses show ads, which come from Google (see "Ads" below).
+accounts and no tracking. Every course is free, and the game shows ads, which come from Google (see "Ads" below).
 
 ## What stays on your iPhone
 
@@ -36,6 +36,12 @@ If you're signed in to Game Center, Fore! uses it for online matches with friend
 Game Center nickname, scores and the shots in a match are handled by Apple's Game Center and shown to the players you
 play against or who view the leaderboards. Apple runs Game Center under its own privacy policy; none of it comes to us.
 
+## The Daily Challenge
+
+Your iPhone makes the day's holes itself. When you're online, Fore! also checks a small public file on our website,
+getfore.app, for the right date and any corrections to the holes. The request says nothing about you or your game. As
+with any website, the company that hosts it (Cloudflare) receives your IP address when you connect; we don't use it.
+
 ## Replays and sharing
 
 Fore! can make a short video of a great shot. It's made on your iPhone and only leaves it if you share it or save it to
@@ -43,8 +49,8 @@ your Photos (iOS asks your permission first). The Daily Challenge share text is 
 
 ## Ads
 
-Now and then, after a round on a free course, Fore! shows a short ad on your iPhone (never on your TV). You can also
-choose to watch an ad to try a course you haven't bought. Remove Ads in the shop turns off the ads between rounds.
+Now and then, after a round, Fore! shows a short ad on your iPhone (never on your TV). The ads are what keep every
+course free.
 
 The ads come from **Google AdMob**. To show an ad and count that it was shown, Google's software in the app sends
 Google information such as your iPhone's model and iOS version, your IP address (from which Google works out a rough
@@ -62,7 +68,7 @@ https://policies.google.com/technologies/partner-sites.
 
 ## Purchases
 
-Courses are bought through the App Store. Apple handles the payment; we never see your payment details.
+There's nothing to buy in Fore!, so we never handle any payment details.
 
 ## Children
 

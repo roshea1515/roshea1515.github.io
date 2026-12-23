@@ -11,11 +11,8 @@ your iPhone model and iOS version.
 
 ## Common questions
 
-**Purchases didn't unlock.** Open Courses and tap **Restore Purchases**, signed in with the Apple Account you bought
-them on.
-
-**Remove Ads came with a free course but I can't see my pick.** On a new iPhone without iCloud, the shop asks you to
-pick again.
+**Do I have to pay for anything?** No. Every course is free, and there's nothing to buy. Fore! shows a short ad now and
+then after a round, always on your iPhone and never on your TV.
 
 **How do I play?** Two ways, and you can switch any time in Settings. Gentle: hold the phone close in both hands,
 elbows tucked in, and flick your wrists. Touch: drag down and flick up on the screen, with no movement at all. How to
